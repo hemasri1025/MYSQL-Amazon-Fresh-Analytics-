@@ -6,3 +6,4 @@ Performed SQL operations such as **INSERT, UPDATE, DELETE, SELECT, JOIN and subq
 Used **GROUP BY, aggregate functions and normalization** to analyse business data.  
 Identified useful insights about **customer behaviour, product sales and Prime membership**.  
 This project helped me improve my **SQL skills and practical database management knowledge**.
+![Uploading AMAZON_EER DIAGRAM.png…]()
